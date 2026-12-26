@@ -1,0 +1,27 @@
+Name: sample_mini
+Courses: 4
+Rooms: 2
+Days: 3
+Periods_per_day: 3
+Curricula: 2
+Constraints: 2
+
+COURSES:
+c01 gv1 3 2 45
+c02 gv1 2 2 30
+c03 gv2 3 2 55
+c04 gv3 2 2 25
+
+ROOMS:
+rA 50
+rB 30
+
+CURRICULA:
+q1 2 c01 c03
+q2 2 c02 c04
+
+UNAVAILABILITY_CONSTRAINTS:
+c01 0 0
+c03 2 2
+
+END.
